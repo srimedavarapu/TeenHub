@@ -1,0 +1,4 @@
+streamlit==1.56.0
+beautifulsoup4>=4.12,<5
+feedparser>=6,<7
+requests>=2.32,<3
